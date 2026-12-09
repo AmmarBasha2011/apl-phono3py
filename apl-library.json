@@ -1,20 +1,20 @@
 {
-  "name": "phono3py",
-  "package": "phono3py",
-  "version": "1.0.0",
-  "title": "مكتبة phono3py — مكتبة phono3py للغة APL للغة APL",
-  "description": "مكتبة phono3py للغة APL. كلمات عربية للغة APL تلف حزمة phono3py.",
-  "entry": "phono3py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "phono3py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "phono3py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-phono3py"
+ "name": "phono3py",
+ "package": "phono3py",
+ "version": "1.0.0",
+ "title": "مكتبة phono3py للغة APL",
+ "description": "مكتبة phono3py للغة APL. كلمات عربية للغة APL تلف حزمة phono3py.",
+ "entry": "phono3py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "phono3py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "phono3py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-phono3py"
 }
