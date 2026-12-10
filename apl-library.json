@@ -3,7 +3,7 @@
  "package": "phono3py",
  "version": "1.0.0",
  "title": "مكتبة phono3py للغة APL",
- "description": "مكتبة phono3py للغة APL. كلمات عربية للغة APL تلف حزمة phono3py.",
+ "description": "حساب التوصيل الحراري للشبكات البلورية بأسماء عربية: التفاعلات ثلاثية الفونون والكثافة.",
  "entry": "phono3py_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
