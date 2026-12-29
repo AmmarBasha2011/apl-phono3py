@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة phono3py للغة APL
 
 مكتبة phono3py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `phono3py`.
